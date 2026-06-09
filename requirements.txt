@@ -1,0 +1,6 @@
+streamlit
+pandas
+matplotlib
+pymupdf
+reportlab
+python-dotenv
